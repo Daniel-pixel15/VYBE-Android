@@ -1,5 +1,4 @@
 
-
 name: Build VYBE Android APK
 
 on:
@@ -13,6 +12,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Check out VYBE
         uses: actions/checkout@v4
@@ -32,6 +32,12 @@ jobs:
         run: |
           npm install
           npm install --save-dev @capacitor/assets
+
+      - name: Prepare web files
+        run: |
+          mkdir -p www
+          cp index.html app.js styles.css manifest.json sw.js www/
+          cp -r assets www/assets
 
       - name: Create Android project
         run: npx cap add android
