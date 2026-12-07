@@ -1,0 +1,18 @@
+{
+  "name": "vybe-personal-wishlist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VYBE personal wishlist and budget app",
+  "scripts": {
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:build:debug": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

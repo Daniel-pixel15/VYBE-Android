@@ -1,0 +1,8 @@
+{
+  "appId": "com.vybe.personal",
+  "appName": "VYBE",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
